@@ -1,0 +1,9 @@
+{
+  "name": "@elnemer/mcp-ts-semantic-cache-key",
+  "version": "1.0.0",
+  "description": "Normalizes whitespace, case, and punctuation to build deterministic LLM cache keys.",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": { "test": "node --test" },
+  "license": "MIT"
+}
